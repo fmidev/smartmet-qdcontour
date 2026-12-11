@@ -25,6 +25,10 @@ class ContourPattern
 #endif
 
   virtual ~ContourPattern() = default;
+  ContourPattern(const ContourPattern&) = default;
+  ContourPattern& operator=(const ContourPattern&) = default;
+  ContourPattern(ContourPattern&&) = default;
+  ContourPattern& operator=(ContourPattern&&) = default;
   ContourPattern(float theLoLimit,
                  float theHiLimit,
                  const std::string &thePattern,
